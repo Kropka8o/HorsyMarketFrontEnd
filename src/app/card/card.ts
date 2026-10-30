@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import {Component, input} from '@angular/core';
+import {HttpClient} from '@angular/common/http';
+import {Post} from '../../types/Post';
 
 @Component({
   imports: [],
@@ -6,4 +8,6 @@ import { Component } from '@angular/core';
   styleUrl: './card.css',
   templateUrl: './card.html',
 })
-export class Card {}
+export class Card {
+  post = input.required<Post>()
+}

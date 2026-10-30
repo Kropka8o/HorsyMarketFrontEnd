@@ -13,9 +13,9 @@
       <p>Vind een paard dat bij jou past!</p>
     </div>
       <div class="posts">
-        @for (post of posts(); track post) {
+        @for (post of posts(); track post.id) {
           <div class="post">
-            <app-card></app-card>
+            <app-card [post]="post"></app-card>
           </div>
         }
       </div>
