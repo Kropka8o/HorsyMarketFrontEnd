@@ -3,7 +3,7 @@
     <header>
       <nav>
         <a href="#">Advertenties</a>
-        <a href="#">Advertentie maken</a>
+        <a href="post/create">Advertentie maken</a>
         <a href="#">Profiel</a>
       </nav>
     </header>
@@ -12,16 +12,8 @@
       <h1>Welkom bij HorsyMarket!</h1>
       <p>Vind een paard dat bij jou past!</p>
     </div>
-      <div class="posts">
-        @for (post of posts(); track post.id) {
-          <div class="post">
-            <app-card [post]="post"></app-card>
-          </div>
-        }
-      </div>
+        <router-outlet />
     </body>
     <footer>footer</footer>
   </div>
 </main>
-
-<router-outlet />

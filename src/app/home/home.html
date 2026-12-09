@@ -1,0 +1,7 @@
+<div class="posts">
+  @for (post of posts(); track post.id) {
+    <div class="post">
+      <app-card [post]="post"></app-card>
+    </div>
+  }
+</div>
