@@ -19,11 +19,8 @@ export class Home {
   posts = signal<Post[]>([]);
 
   constructor() {
-    console.log("test")
     this.http.get<Post[]>('http://localhost:8080/api/posts').subscribe((data) => {
       this.posts.set(data);
-      console.log(data);
-      console.log("test2")
     });
   }
 }
