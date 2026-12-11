@@ -1,6 +1,6 @@
 import {Component, input} from '@angular/core';
 import {HttpClient} from '@angular/common/http';
-import {Post} from '../../types/Post';
+import {PostType} from '../../types/PostType';
 
 @Component({
   imports: [],
@@ -9,5 +9,5 @@ import {Post} from '../../types/Post';
   templateUrl: './card.html',
 })
 export class Card {
-  post = input.required<Post>()
+  post = input.required<PostType>()
 }

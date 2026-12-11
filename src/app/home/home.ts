@@ -2,7 +2,7 @@ import {Component, inject, signal} from '@angular/core';
 import {Card} from "../card/card";
 import {RouterModule, RouterOutlet} from "@angular/router";
 import {HttpClient} from '@angular/common/http';
-import {Post} from '../../types/Post';
+import {PostType} from '../../types/PostType';
 
 @Component({
   imports: [RouterOutlet, Card, RouterModule],
@@ -16,10 +16,10 @@ export class Home {
 
   http = inject(HttpClient);
 
-  posts = signal<Post[]>([]);
+  posts = signal<PostType[]>([]);
 
   constructor() {
-    this.http.get<Post[]>('http://localhost:8080/api/posts').subscribe((data) => {
+    this.http.get<PostType[]>('http://localhost:8080/api/posts').subscribe((data) => {
       this.posts.set(data);
     });
   }
